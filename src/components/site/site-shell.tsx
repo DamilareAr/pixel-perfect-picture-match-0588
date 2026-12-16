@@ -58,7 +58,7 @@ function SiteHeader() {
 
         <div className="hidden lg:block">
           <Button asChild size="lg" className="h-11 bg-sun px-5 text-sun-foreground shadow-none hover:bg-sun/90">
-            <Link to="/contact#message">
+            <Link to="/contact">
               Get a quote <ArrowRight aria-hidden="true" />
             </Link>
           </Button>
@@ -98,7 +98,7 @@ function SiteHeader() {
               </Link>
             ))}
             <Button asChild className="mt-4 h-11 w-full bg-sun text-sun-foreground hover:bg-sun/90">
-              <Link to="/contact#message" onClick={() => setMenuOpen(false)}>
+              <Link to="/contact" onClick={() => setMenuOpen(false)}>
                 Get a quote <ArrowRight aria-hidden="true" />
               </Link>
             </Button>

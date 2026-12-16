@@ -58,7 +58,7 @@ function ServicesPage() {
         <section className="bg-forest-deep px-5 py-16 text-primary-foreground sm:px-8 sm:py-20 lg:px-12 lg:py-24">
           <div className="mx-auto grid max-w-[1280px] gap-8 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center" data-reveal>
             <div className="max-w-2xl"><p className="eyebrow eyebrow-light"><Sun aria-hidden="true" className="size-4" />Let’s find your starting point</p><h2 className="mt-4 text-3xl font-semibold sm:text-4xl">Every space has its own energy needs.</h2><p className="mt-4 text-base leading-7 text-primary-foreground/75">Share what you are looking for and talk through the next steps with Hausnergy.</p></div>
-            <Button asChild size="lg" className="h-12 bg-sun px-6 text-sun-foreground shadow-none hover:bg-sun/90"><Link to="/contact#message">Talk to our team <ArrowRight aria-hidden="true" /></Link></Button>
+            <Button asChild size="lg" className="h-12 bg-sun px-6 text-sun-foreground shadow-none hover:bg-sun/90"><Link to="/contact">Talk to our team <ArrowRight aria-hidden="true" /></Link></Button>
           </div>
         </section>
       </main>
