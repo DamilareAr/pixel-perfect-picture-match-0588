@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Public website structure
+
+- Keep shared site navigation, footer, and reusable public-page sections in `src/components/site/`, with each public page defined as its own file-based route so it has a distinct URL and metadata.
