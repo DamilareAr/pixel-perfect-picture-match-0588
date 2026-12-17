@@ -37,7 +37,7 @@ function SiteHeader() {
     <header className="site-header sticky top-0 z-50 border-b border-border/70 bg-background/95 backdrop-blur-md">
       <div className="mx-auto grid min-h-[76px] max-w-[1440px] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-7 lg:flex lg:justify-between lg:px-10">
         <Link to="/" aria-label="Hausnergy Limited home" className="brand-lockup">
-          <img src={logo.url} alt="Hausnergy Limited" className="brand-lockup-image" />
+          <img src={logo.url} alt="Hausnergy Limited" className="brand-lockup-image h-[68px] w-[120px] object-contain sm:h-[76px] sm:w-[134px] lg:h-[84px] lg:w-[148px]" />
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary navigation">
@@ -115,7 +115,7 @@ function SiteFooter() {
       <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-12 sm:px-8 lg:grid-cols-[1.2fr_0.8fr_1fr] lg:px-12 lg:py-16">
         <div>
           <Link to="/" aria-label="Hausnergy Limited home" className="footer-logo-lockup">
-            <img src={logo.url} alt="Hausnergy Limited" className="brand-lockup-image" />
+            <img src={logo.url} alt="Hausnergy Limited" className="brand-lockup-image h-[68px] w-[120px] object-contain sm:h-[76px] sm:w-[134px] lg:h-[84px] lg:w-[148px]" />
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/75">
             Solar energy and renewable power solutions in Ede, Osun State.
